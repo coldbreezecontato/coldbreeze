@@ -116,8 +116,8 @@ export const createCheckoutSession = async (
     payment_method_types: ["card"],
     line_items,
     metadata: { orderId },
-    success_url: `${process.env.NEXT_PUBLIC_APP_URL}/checkout/success`,
-    cancel_url: `${process.env.NEXT_PUBLIC_APP_URL}/checkout/cancel`,
+    success_url: `https://coldbreeze-blond.vercel.app/checkout/success`,
+    cancel_url: `https://coldbreeze-blond.vercel.app/checkout/cancel`,
   });
 
   return { id: checkoutSession.id };
